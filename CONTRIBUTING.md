@@ -28,7 +28,7 @@ git sparse-checkout init --cone
 git sparse-checkout set template
 git checkout main
 ```
-copy the template and change it according to rules then
+copy the template and change it according to rules and change name of copied folder from template to name-of-project then
 ```powershell
 git switch -c name-of-project
 git add --sparse name-of-project/
@@ -38,7 +38,8 @@ git push -u origin zadanie312
 
 ## Editing a Repository
 
-If you want to edit your repository you fork it then make changes according to instructions and then request pull
+If you want to edit your repository you fork it then make changes according to rules and then request pull
+
 ```powershell
 git clone --filter=blob:none --no-checkout github//WitGit
 cd WitGit
