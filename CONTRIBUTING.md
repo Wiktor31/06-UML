@@ -20,10 +20,35 @@ Thank you for being intrested in contributing. Following guide will explain you 
 ## Creating a Repository
 
 When creating a new repository, ensure that all files comply with the current standards. Submit the prepared files for review.
+git clone --filter=blob:none --no-checkout github//WitGit  aby nie pobierać całego repozytorium
+cd WitGit
+git sparse-checkout init --cone
+git sparse-checkout set template
+git checkout main
+
+copy the template and change it according to rules then
+git switch -c name-of-project
+git add --sparse name-of-project/
+git commit -m "Add name-of-project"
+git push -u origin zadanie312
+
 
 ## Editing a Repository
 
 If you want to edit your repository you fork it then make changes according to instructions and then request pull
+git clone --filter=blob:none --no-checkout github//WitGit  aby nie pobierać całego repozytorium
+cd WitGit
+git sparse-checkout init --cone
+git sparse-checkout set your_project
+git checkout main
+
+make changes
+
+git switch -c name-of-project_change
+git add .
+git commit -m "change name-of-project"
+git push -u origin zadanie312_change
+
 
 ## Reporting Bugs
 
