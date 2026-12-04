@@ -22,7 +22,7 @@ Thank you for being intrested in contributing. Following guide will explain you 
 When creating a new repository, ensure that all files comply with the current standards. Submit the prepared files for review.
 
 ```powershell
-git clone --filter=blob:none --no-checkout github//WitGit  aby nie pobierać całego repozytorium
+git clone --filter=blob:none --no-checkout github//WitGit
 cd WitGit
 git sparse-checkout init --cone
 git sparse-checkout set template
@@ -40,7 +40,7 @@ git push -u origin zadanie312
 
 If you want to edit your repository you fork it then make changes according to instructions and then request pull
 ```powershell
-git clone --filter=blob:none --no-checkout github//WitGit  aby nie pobierać całego repozytorium
+git clone --filter=blob:none --no-checkout github//WitGit
 cd WitGit
 git sparse-checkout init --cone
 git sparse-checkout set your_project
