@@ -4,19 +4,18 @@ Thank you for being intrested in contributing. Following guide will explain you 
 
 ## Table of Contents
 
-- [Features](#features)
-- [Creating a Repository](#creating-a-repository)
+- [Ways to contribute](#features)
+- [Adding a Repository](#creating-a-repository)
 - [Editing a Repository](#editing-a-repository)
 - [Reporting Bugs](#reporting-bugs)
 - [Requesting Features](#requesting-features)
 
-## Features
+## Ways to contribute
 
-- Create appointments
-- Delete appointments
-- Edit appointments
-- Import appointments from CSV
-- H2 database integration
+- Adding Repository - For adding a repository to this collection
+- Edit Repository - For making changes to an existing repository
+- Reporting Bugs - For reporting bugs and issues
+- Requesting Features - For suggesting new features or improvements 
 
 ## Creating a Repository
 
@@ -24,7 +23,7 @@ When creating a new repository, ensure that all files comply with the current st
 
 ## Editing a Repository
 
-When making changes to an existing repository, follow the applicable standards and submit your changes for review.
+If you want to edit your repository you fork it then make changes according to instructions and then request pull
 
 ## Reporting Bugs
 
