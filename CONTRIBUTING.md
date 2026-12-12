@@ -64,7 +64,7 @@ In the description, explain:
 
 - What happened.
 
-- what was supposed to happen.
+- What was supposed to happen.
 
 - Steps to achieve the problem.
 
